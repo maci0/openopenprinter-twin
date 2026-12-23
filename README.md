@@ -1,6 +1,6 @@
 # openopenprinter, digital twin
 
-A simulated Openprinter that runs its own firmware in your browser:
+A simulated Openprinter that runs its own firmware in your browser and prints your pictures:
 <https://maci0.github.io/openopenprinter-twin/>
 
 This repository holds the built page only. openopenprinter is a derived reproduction of the

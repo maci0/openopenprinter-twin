@@ -13,6 +13,9 @@ the firmware with your own version of it. The firmware also contains parts of ne
 (https://sourceware.org/newlib/COPYING.NEWLIB) and of the GCC runtime libraries (GPL 3 with the
 GCC Runtime Library Exception).
 
+The room behind the printer, and its light, is "Brown Photostudio 02" from Poly Haven
+(https://polyhaven.com/a/brown_photostudio_02), CC0.
+
 ================================================================================================
 three.js, in the page
 ================================================================================================
@@ -66,14 +69,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================================
-Poppins, the typeface
+IBM Plex, the typeface
 ================================================================================================
 
-Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
-This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
