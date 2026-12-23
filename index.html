@@ -9,7 +9,7 @@
 <link rel="icon" href="./icon-31bwwvah.svg" type="image/svg+xml">
 
 
-<link rel="stylesheet" crossorigin href="./chunk-v0ywwaa2.css"><script type="module" crossorigin src="./chunk-dp9srr42.js"></script></head>
+<link rel="stylesheet" crossorigin href="./chunk-2rnp7767.css"><script type="module" crossorigin src="./chunk-hk9t8y36.js"></script></head>
 <body data-page="twin">
 <div id="app">
 <header class="head">
@@ -25,7 +25,7 @@
 <canvas id="paper" role="img" aria-label="Paper in the printer, with what has been printed"></canvas>
 <div id="sheets"></div>
 </section>
-<p class="loading" id="loading">Loading the printer</p>
+<div class="loading" id="loading" role="status"><span id="loading-text">Loading the printer</span> <button id="load-again" type="button" hidden>Try again</button></div>
 <p class="note"><span id="data-note"></span> Derived from Open Tools’ Openprinter, not made or endorsed by them. <a href="./twin/notices.txt">Licences</a></p>
 <p class="drop-here" aria-hidden="true">Drop the picture to print it</p>
 </main>
@@ -63,7 +63,7 @@
 </section>
 </aside>
 <footer class="foot">
-<div class="status"><p id="note" role="status">Starting.</p><progress id="progress" max="1" value="0" aria-label="Job progress" hidden></progress></div>
+<div class="status"><p id="note" role="status">Starting.</p><button id="start-again" type="button" hidden>Try again</button><progress id="progress" max="1" value="0" aria-label="Job progress" hidden></progress></div>
 <fieldset class="row set" id="views"><legend class="sr">View</legend><button type="button" data-view="printer" aria-pressed="true">Printer</button><button type="button" data-view="page" aria-pressed="false">Page</button><button type="button" data-view="carriage" aria-pressed="false">Carriage</button><button type="button" data-view="cutter" aria-pressed="false">Cutter</button><button type="button" data-view="display" aria-pressed="false">Display</button><button type="button" data-view="back" aria-pressed="false">Back</button><button type="button" data-view="flat" aria-pressed="false">Drops</button></fieldset>
 <button id="cover" type="button" class="check" aria-pressed="false">Cover</button>
 <fieldset class="row set" id="paces"><legend class="sr">Speed</legend><button type="button" data-pace="real" aria-pressed="false">Real time</button><button type="button" data-pace="fast" aria-pressed="true">Fast</button><button type="button" data-pace="paused" aria-pressed="false">Pause</button></fieldset>
