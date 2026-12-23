@@ -9,7 +9,7 @@
 <link rel="icon" href="./icon-31bwwvah.svg" type="image/svg+xml">
 
 
-<link rel="stylesheet" crossorigin href="./chunk-mdc0g25k.css"><script type="module" crossorigin src="./chunk-z0vgtc8h.js"></script></head>
+<link rel="stylesheet" crossorigin href="./chunk-v0ywwaa2.css"><script type="module" crossorigin src="./chunk-dp9srr42.js"></script></head>
 <body data-page="twin">
 <div id="app">
 <header class="head">
@@ -19,11 +19,12 @@
 </header>
 <main id="view" aria-label="Printer">
 <div id="scene"></div>
-<div id="flat" hidden>
+<!-- biome-ignore lint/a11y/noNoninteractiveTabindex: what scrolls must take the arrow keys, which Safari gives only what has the focus -->
+<section id="flat" aria-label="Page and sheets" tabindex="0" hidden>
 <p id="paper-help">Each drop lies where the nozzle was when its pulse ended. The dashed line is the blade.</p>
 <canvas id="paper" role="img" aria-label="Paper in the printer, with what has been printed"></canvas>
 <div id="sheets"></div>
-</div>
+</section>
 <p class="loading" id="loading">Loading the printer</p>
 <p class="note"><span id="data-note"></span> Derived from Open Tools’ Openprinter, not made or endorsed by them. <a href="./twin/notices.txt">Licences</a></p>
 <p class="drop-here" aria-hidden="true">Drop the picture to print it</p>
